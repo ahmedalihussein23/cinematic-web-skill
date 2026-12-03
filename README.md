@@ -41,7 +41,7 @@ Open the output file in a browser. For a project-specific result, copy an exampl
 | Target | Status |
 |---|---|
 | Agent Skills format | Metadata and naming validated locally |
-| skills CLI | Public install to Codex scope will be run before batch release |
+| skills CLI | Public Skills CLI install tested for Codex file placement; runtime behavior inside a live agent was not tested. |
 | Codex / Claude Code / Cursor / Copilot / Gemini CLI | Format is portable; each runtime is not yet individually tested |
 | Output page | Semantic HTML/CSS/JS; no UI framework or remote asset required |
 
