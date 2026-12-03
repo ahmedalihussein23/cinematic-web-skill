@@ -27,9 +27,21 @@ class CinematicWebTests(unittest.TestCase):
         self.assertNotIn("<Launch>", page)
 
     def test_rejects_external_or_javascript_action(self):
+        for href in ("javascript:alert(1)", "//outside.example/path", "/\\\\outside.example"):
+            with self.subTest(href=href):
+                data = self.manifest()
+                data["scenes"][0]["href"] = href
+                with self.assertRaises(ValueError):
+                    cinematic_web.render(data)
+
+    def test_rejects_non_text_summary_and_action_fields(self):
         data = self.manifest()
-        data["scenes"][0]["href"] = "javascript:alert(1)"
-        with self.assertRaises(ValueError):
+        data["summary"] = {"unexpected": "object"}
+        with self.assertRaisesRegex(ValueError, "summary"):
+            cinematic_web.render(data)
+        data = self.manifest()
+        data["scenes"][0]["action"] = ["Read"]
+        with self.assertRaisesRegex(ValueError, "action"):
             cinematic_web.render(data)
 
     def test_all_three_examples_generate_distinct_three_scene_pages(self):
