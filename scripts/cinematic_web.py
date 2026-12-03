@@ -16,8 +16,9 @@ def validate(manifest: dict) -> None:
     for field in ("title", "summary", "scenes"):
         if field not in manifest:
             raise ValueError(f"missing {field}")
-    if not isinstance(manifest["title"], str) or not manifest["title"].strip():
-        raise ValueError("title must be non-empty text")
+    for field in ("title", "summary"):
+        if not isinstance(manifest[field], str) or not manifest[field].strip():
+            raise ValueError(f"{field} must be non-empty text")
     if not isinstance(manifest["scenes"], list) or not manifest["scenes"]:
         raise ValueError("scenes must be a non-empty list")
     seen = set()
@@ -33,8 +34,18 @@ def validate(manifest: dict) -> None:
             raise ValueError(f"duplicate scene id: {scene['id']}")
         seen.add(scene["id"])
         href = scene.get("href")
-        if href is not None and (not isinstance(href, str) or not (href.startswith("#") or href.startswith("./") or href.startswith("/")) or ":" in href):
+        if href is not None and (
+            not isinstance(href, str)
+            or not (href.startswith("#") or href.startswith("./") or href.startswith("/"))
+            or href.startswith("//")
+            or ":" in href
+            or "\\" in href
+            or any(ord(char) < 32 for char in href)
+        ):
             raise ValueError("scene href must be a local path or fragment")
+        for field in ("eyebrow", "action"):
+            if field in scene and not isinstance(scene[field], str):
+                raise ValueError(f"scene {field} must be text")
 
 
 def render(manifest: dict) -> str:
