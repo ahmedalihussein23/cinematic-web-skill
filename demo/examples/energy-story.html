@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An explanatory story about reading solar production data without claiming unverified energy savings."><title>A clearer solar day</title>
+  <style>
+    :root{--ink:#f5f2eb;--muted:#b5b0a6;--surface:#171a1e;--accent:#f3a25b;--line:#3e4247;--measure:68rem;color-scheme:dark}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 76% 8%,#343638 0,transparent 45%),#101214;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+    a{color:inherit} a:focus-visible{outline:3px solid var(--accent);outline-offset:4px} .skip{position:absolute;top:-5rem;left:1rem;background:#fff;color:#111;padding:.7rem;z-index:2} .skip:focus{top:1rem}
+    header,main,footer{width:min(100% - 2rem,var(--measure));margin-inline:auto} header{min-height:85vh;display:grid;align-content:center;padding-block:6rem} .eyebrow{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;font-weight:700} h1{font-size:clamp(3rem,9vw,7rem);line-height:.98;letter-spacing:-.06em;max-width:12ch;margin:.25em 0} header>p:last-child{max-width:42rem;color:var(--muted);font-size:clamp(1rem,2vw,1.25rem)}
+    .scene{min-height:70vh;border-top:1px solid var(--line);display:grid;align-content:center;padding:5rem clamp(1rem,8vw,8rem);max-width:55rem;margin-inline:auto} h2{font-size:clamp(2rem,5vw,4rem);line-height:1.05;letter-spacing:-.04em;max-width:16ch;margin:.25em 0} .scene>p:not(.eyebrow){max-width:40rem;color:var(--muted);font-size:1.1rem} .scene-link{display:inline-block;margin-top:1.2rem;color:var(--accent);font-weight:700} footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted)}
+    @media(prefers-reduced-motion:no-preference){.scene{opacity:.88;transform:translateY(0);transition:opacity .5s ease,transform .5s ease}.js-ready .scene{opacity:.35;transform:translateY(1rem)}.js-ready .scene.is-visible{opacity:1;transform:none}}
+    @media(max-width:40rem){header{min-height:75svh}.scene{min-height:58svh;padding:4rem .25rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body><a class="skip" href="#story">Skip to story</a>
+<header><p class="eyebrow">A story-led web page</p><h1>A clearer solar day</h1><p>An explanatory story about reading solar production data without claiming unverified energy savings.</p></header>
+<main id="story"><section class="scene" id="signal" aria-labelledby="signal-title"><p class="eyebrow">01 / Signal</p><h2 id="signal-title">Start with the measurement</h2><p>Name the measurement, units, date range, and data source before interpreting the chart.</p></section>
+<section class="scene" id="variation" aria-labelledby="variation-title"><p class="eyebrow">02 / Variation</p><h2 id="variation-title">Weather and season shape the curve</h2><p>Separate observed variation from an explanation; disclose missing periods and assumptions.</p></section>
+<section class="scene" id="limits" aria-labelledby="limits-title"><p class="eyebrow">03 / Limits</p><h2 id="limits-title">A useful model also shows its limits</h2><p>Show uncertainty and the next action instead of presenting a forecast as a guarantee.</p></section></main><footer>Generated with CinematicWeb. Review content, routes, and visual behavior before release.</footer>
+<script>
+  (()=>{const scenes=[...document.querySelectorAll('.scene')];if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window))return;document.documentElement.classList.add('js-ready');const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle('is-visible',e.isIntersecting)),{threshold:.18});scenes.forEach(s=>observer.observe(s));})();
+</script></body></html>

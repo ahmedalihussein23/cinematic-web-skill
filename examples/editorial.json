@@ -1,0 +1,9 @@
+{
+  "title": "The city after rain",
+  "summary": "A short editorial story about how a city changes after a storm.",
+  "scenes": [
+    {"id":"streetlight","eyebrow":"01 / Opening","heading":"The last rain gives the street back","body":"A quiet opening scene introduces the place and the question without hiding the page behind a loading animation."},
+    {"id":"pavement","eyebrow":"02 / Detail","heading":"Water turns the pavement into a second sky","body":"One strong image and one supporting sentence keep this section legible on a narrow screen."},
+    {"id":"morning","eyebrow":"03 / Resolution","heading":"Morning arrives in ordinary colors","body":"The ending resolves the narrative and leaves navigation available at every point.","href":"#story","action":"Return to the story"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Make the next step visible",
+  "summary": "A product launch story that moves from a real workflow problem to a concise product demonstration.",
+  "scenes": [
+    {"id":"friction","eyebrow":"01 / Problem","heading":"Small delays compound into a lost afternoon","body":"Describe the user's observed friction. Do not invent customer quotes or metrics."},
+    {"id":"workflow","eyebrow":"02 / Demonstration","heading":"One clear action closes the loop","body":"Show the actual working product state. Replace this sample copy with a verified screen or local demo."},
+    {"id":"start","eyebrow":"03 / Next step","heading":"Try the workflow with your own project","body":"Keep the call to action specific and honest about what is available today.","href":"#story","action":"Review the scenes"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "A clearer solar day",
+  "summary": "An explanatory story about reading solar production data without claiming unverified energy savings.",
+  "scenes": [
+    {"id":"signal","eyebrow":"01 / Signal","heading":"Start with the measurement","body":"Name the measurement, units, date range, and data source before interpreting the chart."},
+    {"id":"variation","eyebrow":"02 / Variation","heading":"Weather and season shape the curve","body":"Separate observed variation from an explanation; disclose missing periods and assumptions."},
+    {"id":"limits","eyebrow":"03 / Limits","heading":"A useful model also shows its limits","body":"Show uncertainty and the next action instead of presenting a forecast as a guarantee."}
+  ]
+}
